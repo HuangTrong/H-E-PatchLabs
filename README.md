@@ -1,11 +1,8 @@
-<<<<<<< HEAD
-# Hướng dẫn sử dụng H&E PatchLab
+#H&E PatchLab
 Cập nhật: 30/11/2026.
 
 ## Mục lục
 =======
-# H&E PatchLabs
->>>>>>> 9737228c0bc12c00afddc4b14e89e510b4157551
 
 1. [Hệ thống làm gì](#1-hệ-thống-làm-gì)
 2. [Cài đặt](#2-cài-đặt)
