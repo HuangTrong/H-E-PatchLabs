@@ -1,4 +1,5 @@
 ## H&E PatchLab
+> **Giấy phép:** Apache License, Version 2.0 + "Commons Clause" License Condition v1.0 (**source-available**, không phải Open Source; không cấp quyền bán hoặc thu phí dịch vụ từ phần mềm). Xem toàn văn tại [`LICENSE`](./LICENSE).
 Cập nhật: 30/11/2026.
 
 ## Mục lục
@@ -925,3 +926,13 @@ Script `scripts/build_cpp.py`. MỚI: Opt-in native builds with separate configu
 | | `qc_warning:no_supported_images` | Thư mục slide không có ảnh 03b đọc được |
 | | `qc_warning:unsupported_files` | Thư mục slide có file ảnh-giống mà 03b không nạp (vd. `.svs`, `.bmp`) |
 | | `qc_warning:low_resolution`, `qc_warning:overview_image` | `--mode grid`: ảnh có kích thước pixel thô hơn `--qc-max-um-per-px`, hoặc ảnh overview kiểu CytAssist chưa hiệu chuẩn (không phải ảnh kính hiển vi) |
+
+## Giấy phép (License)
+
+Phần mềm này được cấp phép theo **Apache License, Version 2.0**, chịu sự ràng buộc của điều kiện **"Commons Clause" License Condition v1.0**. Đây là giấy phép dạng **source-available** (công khai mã nguồn có điều kiện), **không phải** giấy phép mã nguồn mở (Open Source) được OSI phê duyệt.
+
+Không làm hạn chế các điều kiện khác trong giấy phép, quyền được cấp **không bao gồm** quyền **"Sell"** (bán) phần mềm. Trong phạm vi điều khoản này, "Sell" là việc thực thi bất kỳ hoặc toàn bộ quyền được cấp trong giấy phép để cung cấp cho bên thứ ba — nhằm thu phí hoặc khoản đối giá khác (bao gồm nhưng không giới hạn ở phí hosting, tư vấn hoặc hỗ trợ liên quan đến phần mềm) — một sản phẩm hoặc dịch vụ có giá trị bắt nguồn toàn bộ hoặc phần lớn từ chức năng của phần mềm.
+
+Nội dung tiếng Việt trên đây chỉ nhằm mục đích tóm tắt tham khảo. Toàn văn điều khoản bằng tiếng Anh nằm tại tệp [`LICENSE`](./LICENSE) ở thư mục gốc; trường hợp có khác biệt về cách hiểu, văn bản trong tệp `LICENSE` là bản có giá trị ưu tiên.
+
+Copyright 2026 Huang Trọng (@HuangTrong)
