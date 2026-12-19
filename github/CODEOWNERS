@@ -1,6 +1,4 @@
-# Mặc định gắn bạn làm người duyệt cho toàn bộ tệp tin trong dự án
 * @HuangTrong
 
-# Khóa chặt hơn cho các tệp cấu hình và giấy phép quan trọng (tùy chọn)
 /LICENSE @HuangTrong
 /.github/ @HuangTrong
