@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+
+# Secrets / local config
+.env
+.env.*
+.pseudonym_salt
+**/.pseudonym_salt
+
+# Runtime data (GUI handoff/shutdown files, privacy audit log)
+data/gui/
+data/reports/privacy_audit.jsonl

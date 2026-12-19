@@ -1,0 +1,93 @@
+project:
+  name: h_e_anomaly_detection
+  workspace_root: .
+  seed: 42
+data:
+  manifest_path: data/manifests/manifest.csv
+  patch_manifest_path: data/manifests/patch_manifest.csv
+  mask_dir: data/masks
+  patch_dir: data/patches
+  feature_dir: data/features
+  anomaly_dir: data/anomaly
+  embedding_dir: data/embeddings
+  cluster_dir: data/clusters
+  evaluation_dir: data/evaluation
+  report_dir: data/reports
+  raw_slide_dir: data/raw/slides
+  vlm_anomaly_dir: data/anomaly_vlm
+  plip_feature_dir: data/features_plip
+wsi:
+  slide_exts:
+  - .svs
+  - .tif
+  - .tiff
+  - .mrxs
+  - .ndpi
+  magnification: 20
+  patch_size: 256
+  overlap: 0
+  tissue_threshold: 0.2
+model:
+  backbone: auto
+  feature_dim: 512
+  pretrained: true
+  device: auto
+  fp16: true
+  batch_size: 128
+  num_workers: 6
+scoring:
+  score_mode: hybrid
+  topk: 10
+  bank_size: 50000
+  max_per_slide: null
+  reference_size: 10000
+  leave_one_slide_out: true
+  threshold: 0.95
+  device: auto
+  sanity_check: true
+vlm:
+  backend: conch
+  # No HF_TOKEN / license not accepted for MahmoodLab/conch (gated)? Set this
+  # to 'auto' instead: tries CONCH first, falls back to open-weight PLIP,
+  # then BiomedCLIP, with the downgrade logged and recorded in provenance
+  # (see src/utils/vlm.py::load_vlm). Left as 'conch' here since that is the
+  # intended default backend when a token IS configured.
+  model_id: null
+  embedding_space: contrastive
+  vlm_weight: 0.5
+  logit_scale: null
+  aggregate: max
+  fp16: true
+  batch_size: 64
+  num_workers: 6
+anomaly:
+  method: nearest_neighbor
+  topk: 10
+  threshold: 0.8
+  device: auto
+  bank_format: auto
+  max_vectors: 50000
+  rescale: true
+cluster:
+  method: kmeans
+  n_clusters: 3
+  min_samples: 5
+evaluation:
+  metrics:
+  - silhouette
+  - calinski_harabasz
+llm:
+  backend: ollama
+  model: qwen2.5:3b
+  temperature: 0.2
+  max_tokens: 512
+  host: http://localhost:11434
+  timeout: 120
+  load_in_4bit: false
+privacy:
+  allow_cloud: false
+  redact_text: true
+  pseudonymize_ids: true
+  max_prompt_chars: 20000
+  audit_path: data/reports/privacy_audit.jsonl
+  extra_allowed_keys: []

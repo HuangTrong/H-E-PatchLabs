@@ -1,0 +1,470 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "2F0C098F46EA2600982211C4A67AA69D086F0B2CDE5C11853C0EB9F16E75683A"
+  },
+  {
+    "path": "HUONG_DAN_SU_DUNG.md",
+    "sha256": "B7DE374A68E8C4EBCF11A09CB7B36B34F9DA7F18E4267D27BBDB0383CDCFCCF6"
+  },
+  {
+    "path": "README.md",
+    "sha256": "6C8723AF2FADD30A37321D447D3E9AEB7C159736A3418A8110CE109F5AE239D0"
+  },
+  {
+    "path": "configs/default.yaml",
+    "sha256": "891F9F37BBC6EEEAEAFDED276D485475685165673DD9FDF9923BACA348CD2FF8"
+  },
+  {
+    "path": "data/features_conch/.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "data/manifests/patches_by_slide/.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "data/patches/.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "data/raw/slides/.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "docs/gui.md",
+    "sha256": "570FB88B9B974357FE58F1FF81FDE80FBA38F8EA066577B0EE73A96E3FDA2F28"
+  },
+  {
+    "path": "requirements-gui.txt",
+    "sha256": "B30A3F2D59A0B88C185BD8E82A42849319E5D7B301E06119AADF240B4AA5237A"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "FAD28267CD6E16D72BCECD19EA311BD7E1630A40ECA74CBB654C801FC10E8971"
+  },
+  {
+    "path": "scripts/00_check_env.py",
+    "sha256": "1BFC5B83ECD0C8B031488C689A8D3997DC602C181DC7D0048AC84FD02D421B71"
+  },
+  {
+    "path": "scripts/00b_convert_btf_to_tif.py",
+    "sha256": "A7789582825DAA80CFE866984711930CCC7D88F92EEE02A8981B3F14E2A4D712"
+  },
+  {
+    "path": "scripts/00c_import_inputs.py",
+    "sha256": "650EE7A968AEEFCBD0636CF78667FE6CE65ABD85A101F3119E0F7B9C1074E6EE"
+  },
+  {
+    "path": "scripts/01_build_manifest.py",
+    "sha256": "AC858477DDA6EB1B9357774AAE2A2AAA59A32B21FEB24B4ADE631DA2B9408E3E"
+  },
+  {
+    "path": "scripts/02_tissue_mask.py",
+    "sha256": "30DD68AA54D362F8EF3ED745DCD4B630B2DF1C514C0120BD8B7286DE47668CE1"
+  },
+  {
+    "path": "scripts/03_extract_patches.py",
+    "sha256": "25FCF6ED5C085C1B160D27AD1A8576097EF2D73BA1A58F7C9F296E5DA93834D2"
+  },
+  {
+    "path": "scripts/03b_ingest_prepped_patches.py",
+    "sha256": "6AD2DD619EFE2C2AD85344C9DBD996FEB877A35E63BC54A1979572BEA7962D01"
+  },
+  {
+    "path": "scripts/04_extract_features.py",
+    "sha256": "EEA0D0DE0049695BF31A95482170D9215A49EEAAD65BA4AC28FB6F0F26D8380B"
+  },
+  {
+    "path": "scripts/04b_extract_vlm_from_coords.py",
+    "sha256": "E228AA2B6D6360A4776A116E78CCF2F6C8176DA0C79C0FE78F2AC490B7CFE976"
+  },
+  {
+    "path": "scripts/build_cpp.py",
+    "sha256": "8CF1316C6791F25C8ADBED3F7B84E4241CDC67CEB8CCBF7E08CE1C6C92DF3B59"
+  },
+  {
+    "path": "scripts/p26_bank.py",
+    "sha256": "7F0D0952DCCA42DF26DD85C425E2167035825D6B27062589EB85D54C58115CD3"
+  },
+  {
+    "path": "scripts/run_gui.py",
+    "sha256": "BA6055A0882688E50DDD9BB040B3C172014434CA2DAA32DD9E2E3B12F9B0702A"
+  },
+  {
+    "path": "src/__init__.py",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src/cpp/CMakeLists.txt",
+    "sha256": "DACEE0C6E4624520B83A019F632658279C7EE4AEE941FF7A05FA5618ADBDF6AD"
+  },
+  {
+    "path": "src/cpp/bindings/binding_contract.h",
+    "sha256": "A5EAD8D6B3035670F564C3A779FFF68D3A8F313EDFC4FABA80C0C1D646BF9DF3"
+  },
+  {
+    "path": "src/cpp/bindings/h5_chunk_handle_bind.cpp",
+    "sha256": "AACAA28FB7AD8D39ED2C0FFB187556CC9AD1D1570BDBEE8A74274BE071958288"
+  },
+  {
+    "path": "src/cpp/bindings/heatmap_bind.cpp",
+    "sha256": "3A49071D61DF5BE7E6AE1CDAD8587134598060C0ED8B72372BCB78A9EF877D0C"
+  },
+  {
+    "path": "src/cpp/bindings/kernel_budget.h",
+    "sha256": "4418DCE57EFDFB707CA6CC1A901CDCA1B8CE88F0BB8E4E3D798AE2262EED027E"
+  },
+  {
+    "path": "src/cpp/bindings/knn_core_bind.cpp",
+    "sha256": "76443870B81A40CF39892A318CF56430E7C5098129433FA617C885C4CB9E0F7C"
+  },
+  {
+    "path": "src/cpp/bindings/mask_resample_bind.cpp",
+    "sha256": "E49C49EE2F9F36755A3FEF99E5A656DDDCE28DF18E4A86DEAC8CB82176C92C78"
+  },
+  {
+    "path": "src/cpp/bindings/memguard_bind.cpp",
+    "sha256": "BB938784ABF118D89453B1727092802FB8D4DE9E7BA44D84A77E0A411CCF2C3F"
+  },
+  {
+    "path": "src/cpp/bindings/spatial_index_bind.cpp",
+    "sha256": "7B9C4EF74DDD9AA0E3F904EFE784EE09BC0E211185971122E7EA3A494ED075C7"
+  },
+  {
+    "path": "src/cpp/bindings/wsi_tile_bind.cpp",
+    "sha256": "349856D5D90DB9CC5C6F125C752DF456ADC225108541E4A5A97812B41F2BF975"
+  },
+  {
+    "path": "src/cpp/include/h5_chunk_handle.h",
+    "sha256": "EAB33DB7068DEA761491E77116E5ACC4167B534A901025649FC6CBDA48F836FB"
+  },
+  {
+    "path": "src/cpp/include/heatmap.h",
+    "sha256": "2185D1F9FFDC2786252CC0F9B07AFFD9A4CB9873DAEE3C1372047C2549894D15"
+  },
+  {
+    "path": "src/cpp/include/knn_core.h",
+    "sha256": "2B1602B0F5F014D1D6099BA1448FC2A92CDDF9138332697811E0D53E9A795710"
+  },
+  {
+    "path": "src/cpp/include/mask_resample.h",
+    "sha256": "BBF5271702C462C6C471BC1E36BCE727CACF00BAF9786EF2F0E3A62F3B5971DA"
+  },
+  {
+    "path": "src/cpp/include/memguard.h",
+    "sha256": "0937E22BB297CFB0D6DDBDF71BCD8C6FA544C3390F44D1A623BD7BF7D5DAB3E0"
+  },
+  {
+    "path": "src/cpp/include/spatial_index.h",
+    "sha256": "9CC4A0DB2DE75D202DF2A9CC7242A93020712BDFDFFBE6958B2D2D2DCD9128CA"
+  },
+  {
+    "path": "src/cpp/include/wsi_tile.h",
+    "sha256": "815DA34737008907BB8CF4F77AA8493BFFDEC831842ABACB8CA8BA26DD7870B4"
+  },
+  {
+    "path": "src/cpp/lib/pipeline_knn.cp314-win_amd64.pyd",
+    "sha256": "2476BFD750DCA5B0165B43249BA037501D491AC11C27E550E9888103B0F7D064"
+  },
+  {
+    "path": "src/cpp/src/h5_chunk_handle.cpp",
+    "sha256": "1B094B2C88323B970450E91AE0248D6987B987C40E7F52DB1AABB765F5A836D5"
+  },
+  {
+    "path": "src/cpp/src/heatmap.cpp",
+    "sha256": "0099DC57AF2EAFD3F55CEB7B6D7B21561DEA0DB2EDDB36B6A94E9D36C2FC3D3E"
+  },
+  {
+    "path": "src/cpp/src/knn_core.cpp",
+    "sha256": "87959F084073116850A336815CAEDC56C6CE8E80A93BBCE368CAB9A4BA869C87"
+  },
+  {
+    "path": "src/cpp/src/mask_resample.cpp",
+    "sha256": "5EDFD8ED17EB21BA99ADB553CEEE5497AD3053DD6E65164B81E485CBB4EB6B2C"
+  },
+  {
+    "path": "src/cpp/src/memguard.cpp",
+    "sha256": "FC151C33F6691CB0E8DBA45A8CD304655082B33418DCC9BB8B30C0652AF4C35C"
+  },
+  {
+    "path": "src/cpp/src/spatial_index.cpp",
+    "sha256": "B7D1E0196A022DA10D306CF4148C7606165F05F297C651219367691FDDFF8594"
+  },
+  {
+    "path": "src/cpp/src/wsi_tile.cpp",
+    "sha256": "11367EC810BA2713E1428D9A6E07144B64467698C1E340BEEA23C6993B3867D6"
+  },
+  {
+    "path": "src/gui/__init__.py",
+    "sha256": "98B6EFCD713AFA1F5EFEAED3B164B29CD29290097328180D70922D37CFEF14DC"
+  },
+  {
+    "path": "src/gui/app.py",
+    "sha256": "DC3606A3BFEF223EE60B85BA4815AC437D34C183804343D08F2570B87092DA9E"
+  },
+  {
+    "path": "src/gui/artifacts.py",
+    "sha256": "E2543B568BF4C84E3061FE063BD06CC784343899FEC16C1CD7FA4CFE9B098DBA"
+  },
+  {
+    "path": "src/gui/catalog.py",
+    "sha256": "28234D3C25D7722538458C8D77F817CA6B1C25DB27EF1DE218D7529903761C48"
+  },
+  {
+    "path": "src/gui/cohort.py",
+    "sha256": "BEBA3B47748646AFD2865805F4D7EBA5CB99A2EED74B736129C81BBC049D017A"
+  },
+  {
+    "path": "src/gui/isolated_stage.py",
+    "sha256": "5B17E71A33F997E6A4C0024D39E0EA3EDC12DA60E218C16FAA5A47FCDE8AB6FB"
+  },
+  {
+    "path": "src/gui/jobs.py",
+    "sha256": "279A15D451F5568C2210C80FC7981964793784CC760B5C8FBFA7784E9BA48351"
+  },
+  {
+    "path": "src/gui/patchlab/__init__.py",
+    "sha256": "2F8333E468076F6C671CDE9935C22D6584D417CA7C33287996992331C20B7F76"
+  },
+  {
+    "path": "src/gui/patchlab/actions.py",
+    "sha256": "F1FCCC53F89B880C09501D7C7C9F468EACD00B90ED313712A1FF19275C9E6DAF"
+  },
+  {
+    "path": "src/gui/patchlab/assets/shell.css",
+    "sha256": "6564CE263C0753E508B13139CB0A16B0AC658B5FFEE242D82B533B4A56E67641"
+  },
+  {
+    "path": "src/gui/patchlab/assets/shell.js",
+    "sha256": "1BB1BE25B8E8BC02D4E5BB09F5EED36CABBEC9BAADD7A514A007746EAA969A0D"
+  },
+  {
+    "path": "src/gui/patchlab/commands.py",
+    "sha256": "51D49803CBF06D1D1A9ACF87EBB43AC132F7D160A184F260D0F9CA59F03BD39E"
+  },
+  {
+    "path": "src/gui/patchlab/component.py",
+    "sha256": "100BDBEBC94006503ED4B93F17B51621B9B198ED5F6FCFEC6CA731B4877AB55A"
+  },
+  {
+    "path": "src/gui/patchlab/export_worker.py",
+    "sha256": "B9EE657BB3B5CF52F4AB98B745192755EEF7DA211CD9E43D48B491FC5588092F"
+  },
+  {
+    "path": "src/gui/patchlab/intake.py",
+    "sha256": "88B5F5E0BF04D9B47876D4780F447209F7B6B48C8FCB76DFAAB41050C914E129"
+  },
+  {
+    "path": "src/gui/patchlab/model.py",
+    "sha256": "749265F4D6D101DE0C90D97840F0C0BC7BC830BA5A74872277A8D37188BABB2D"
+  },
+  {
+    "path": "src/gui/patchlab/page.py",
+    "sha256": "76704F192B78E24E54E9FEDC3A8336DA347F9F997CDC1E9338CCA7FF2D837464"
+  },
+  {
+    "path": "src/gui/server_boot.py",
+    "sha256": "2E9D62C7FE663A6C1FBBEA480E2B12EB8689ED4FDC4D98C800DD169DE299D670"
+  },
+  {
+    "path": "src/gui/static/fonts/Inter.woff2",
+    "sha256": "693B77D4F32EE9B8BFC995589B5FAD5E99ADF2832738661F5402F9978429A8E3"
+  },
+  {
+    "path": "src/gui/static/fonts/JetBrainsMono.woff2",
+    "sha256": "31EC365B93E4BAD6F202CE23352A56D01CA4462B2AFC782ED2CF6FA42CA9AC0E"
+  },
+  {
+    "path": "src/gui/static/fonts/OFL-Inter.txt",
+    "sha256": "262481E844521B326F5ECD053E59B98C8B2DA78C8EE1BDBB6E8174305E54935A"
+  },
+  {
+    "path": "src/gui/static/fonts/OFL-JetBrainsMono.txt",
+    "sha256": "A76ABF002C49097D146E86740A3105A5D00450B1592E820A1109A8C5680CD697"
+  },
+  {
+    "path": "src/gui/static/fonts/OFL-SpaceGrotesk.txt",
+    "sha256": "564CE565C371C5E5BBF286006565A7C9AA55A9F56E7CA58D56E05D649DD61A72"
+  },
+  {
+    "path": "src/gui/static/fonts/README.md",
+    "sha256": "0BC67536282991B905FAFEEC4181A36C4C2CEC040AC0AF35C729F69E9B58225B"
+  },
+  {
+    "path": "src/gui/static/fonts/SpaceGrotesk.woff2",
+    "sha256": "8E085AA438094F11487A836652EDD5C054FA6A96F63FC7C282105EE3A4B08C07"
+  },
+  {
+    "path": "src/kernel/__init__.py",
+    "sha256": "7EA2DAFC112DBAEE16330783A1D5AA6FFE80A1AB1F631F22A5715FC7C0F7E84E"
+  },
+  {
+    "path": "src/kernel/discovery_job.py",
+    "sha256": "7ADD1B509EC08FC53E1E10B2B56AB6674A2C05A34597342D24A581122BFE751D"
+  },
+  {
+    "path": "src/kernel/job_selector.py",
+    "sha256": "B6DC811DE39A1A970C54BBBA813BAF54FC392C83CB4053BFF9530C22216699E6"
+  },
+  {
+    "path": "src/kernel/ledger_store.py",
+    "sha256": "F66A2B34842F2924859C5B4E2DEDD42A6C158C87D495FFF2399CC5F6962D840D"
+  },
+  {
+    "path": "src/kernel/pipeline_kernel.py",
+    "sha256": "966B0ECBF8EDC4CBE89AE40A94413C3E545FB376AE074DCC3F40D17235971FE3"
+  },
+  {
+    "path": "src/kernel/process_supervisor.py",
+    "sha256": "4DE67AAA0111DE317E592EFA632DEDD9B0E53756D518396652BD65E16F11FC32"
+  },
+  {
+    "path": "src/kernel/registry_dispatch.py",
+    "sha256": "241867188462FC8F8DF823802C752F44F2F8DC8530CB42AD46E9633DFA47E606"
+  },
+  {
+    "path": "src/kernel/scheduler.py",
+    "sha256": "8A654C803FC1420107B6E5B062A1C872FB1763F6F33AF983DFC45D2FA1C662E7"
+  },
+  {
+    "path": "src/kernel/stage_wrapper.py",
+    "sha256": "EEADD8FD199C8E0F5BB25952537AF06C5F029A3144C0D5DB4DEFD94EEAA8D622"
+  },
+  {
+    "path": "src/kernel/streaming.py",
+    "sha256": "866E70136F9BE962D1506DBDC9D842DB008A1DC50A7F9EF5122FA95126C0A53E"
+  },
+  {
+    "path": "src/kernel/task_ledger.py",
+    "sha256": "AA99CDC43DB8D1067B76EDE964FB36EDEF7AFBCD79974E7553B26FC199FFF1E8"
+  },
+  {
+    "path": "src/utils/__init__.py",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src/utils/artifact_transactions.py",
+    "sha256": "B278FA38259BA4BA7439298AF86B92EADDD3E7ABCE665004AE405B6F791D4038"
+  },
+  {
+    "path": "src/utils/bank_adapter.py",
+    "sha256": "00663E77A3EEA73DCEB6BBF310D817C0D22FA42E165B2ACCB2C7B20456028895"
+  },
+  {
+    "path": "src/utils/bank_sampling.py",
+    "sha256": "F3A41E208410970A4CBCB76089EDAC81EAF95EBDDFF28FF8111CF6DBCD84900C"
+  },
+  {
+    "path": "src/utils/btf_convert.py",
+    "sha256": "F579C599564A7174F37980E9070A0F5DB4B1301895F12C1612F9A035F3347FAD"
+  },
+  {
+    "path": "src/utils/clam_adapter.py",
+    "sha256": "461F9843EF5EF946CEBC90A0734EF10829513693A98C12A06E0D8F708C43B9D7"
+  },
+  {
+    "path": "src/utils/config.py",
+    "sha256": "4946E2720BFAB0C246FD30C51DE180259AF484750F7F52C43A97497BE09FCB64"
+  },
+  {
+    "path": "src/utils/cpp_accel.py",
+    "sha256": "06B4BA96B8486DEE62754DCB0E2283D042157630ECBBA4AFACF7D173D533CFE9"
+  },
+  {
+    "path": "src/utils/cpp_backend.py",
+    "sha256": "85455F8E3A755D9B6CF4A71A8F83C6C5876BC4F0964017519B1FD2BB16E855F9"
+  },
+  {
+    "path": "src/utils/encoder_inventory.py",
+    "sha256": "EE90C8D031E1BD7C9E35943F0B119045EA87C28E13EDE18B7705994707B9C0AC"
+  },
+  {
+    "path": "src/utils/feature_checkpoint.py",
+    "sha256": "1C9C4082A50DAFF2443274E74EEAC9F539DE8F1627FE44DFC4E2AAACB7C06C3F"
+  },
+  {
+    "path": "src/utils/feature_compatibility.py",
+    "sha256": "757EEBE608ECAB4DDC2B3D7AE39DB52B33092EFB571A21B01CC8C4D6AB3E90A8"
+  },
+  {
+    "path": "src/utils/feature_source.py",
+    "sha256": "795661870F8302274CFAE57849B642F9D660F64EB47998FC1FF805DBDC978D46"
+  },
+  {
+    "path": "src/utils/gat_contract.py",
+    "sha256": "E10B1BEB03EABB90641B4E5E54F8922A8AD6A840F6C61056A8E976205F41E31E"
+  },
+  {
+    "path": "src/utils/gpu.py",
+    "sha256": "747569CF5144B244196419B1C8228D2FBD7A4015F0756A91C78FFBCC2093B48D"
+  },
+  {
+    "path": "src/utils/grid_tissue_mask.py",
+    "sha256": "FCF9A09BEB88EFDF269368C098FAB9955C96F2A854AF4742D5B0C45394333ACB"
+  },
+  {
+    "path": "src/utils/h5_chunk_adapter.py",
+    "sha256": "0429F5C99809A815F5C8DB3909007C0330F1C8FD54D8968A1DCC1211229457C8"
+  },
+  {
+    "path": "src/utils/h5_contract.py",
+    "sha256": "F45A502ED14B92FE7BD34436B7D810BD196E1E8F302F44ED9CE5F46320167E66"
+  },
+  {
+    "path": "src/utils/heatmap.py",
+    "sha256": "07E63AF8A1AADFB2D43D920A0B3EC8ECA8D674A38A1317D9B9FAE6785C12D0FA"
+  },
+  {
+    "path": "src/utils/hnsw_bank.py",
+    "sha256": "B137AD2E292102A6ECF700F426B431CA61B217BB621ED6787E55BC7222851D3E"
+  },
+  {
+    "path": "src/utils/input_import.py",
+    "sha256": "CA460D02E048F65626C681C1BBEF34DA381B2150465EC34191968755FD36C2CB"
+  },
+  {
+    "path": "src/utils/io.py",
+    "sha256": "A85C18B417C623273FBF509CF7B2677CF70A9EDBDF56777E728F1CDB162DA43F"
+  },
+  {
+    "path": "src/utils/logger.py",
+    "sha256": "96E1D9CB29739A666AA15301DE0BF4F3F65A3485C34CA14F9EF941B15FF05911"
+  },
+  {
+    "path": "src/utils/mask_contract.py",
+    "sha256": "50A840F2673836AD408A2A419E029377BA59E50C79A6FE0F556EB420C3E783EF"
+  },
+  {
+    "path": "src/utils/privacy.py",
+    "sha256": "C920D93BCBC48F7E41DE95FF05A25DDB60125EFE6454C8E3AD284AAB0C4C79C9"
+  },
+  {
+    "path": "src/utils/registry_probe.py",
+    "sha256": "D3FB561C60C7D4751369E68A6807A03958969AC9E32D61BD3F831063DB678214"
+  },
+  {
+    "path": "src/utils/schema.py",
+    "sha256": "326F5C075B650E7E3055067E9EA224CABF07CE13FFF330E02AA2B423CF8FADEF"
+  },
+  {
+    "path": "src/utils/slide_reader.py",
+    "sha256": "215D2F5F4E9DDD9B7EB4F5927E39AD322D54EE6444F06F8FE690D72290F74E86"
+  },
+  {
+    "path": "src/utils/source_registry.py",
+    "sha256": "54B27B4A3EADF7F8F62296B6909FA57AB3E3C75DA8145407BAE7C966D4C5B2F5"
+  },
+  {
+    "path": "src/utils/spatial_pruning.py",
+    "sha256": "5E68451B0D5E6D7AE04C1C8783791B85BBDB67BFFEC87C76A24F430C9BF263AA"
+  },
+  {
+    "path": "src/utils/vlm.py",
+    "sha256": "F15E511F0BDACA637E471B7D29D77767A9AA57148A45C90780E1BDBD2E1B9213"
+  },
+  {
+    "path": "start_gui.cmd",
+    "sha256": "D08074F52CED2CE7704C2DDFF0703F94AD776ABAE494C6FC8BA8199BE31C031D"
+  }
+]

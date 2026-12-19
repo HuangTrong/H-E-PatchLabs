@@ -1,0 +1,72 @@
+# -*- coding: utf-8 -*-
+# SỬA (PB-012, 2026-11-27): khai báo UTF-8 cho pip. pip < 23 (vd. pip 22.2.1 của venv Python 3.10) đọc
+# file này bằng encoding của locale (cp1252 trên Windows) và lỗi UnicodeDecodeError ở comment tiếng Việt.
+#
+# MỚI (PB-012/PB-013, 2026-11-27): dependency bắt buộc theo route (người dùng duyệt), kiểm bằng
+#   python scripts/00_check_env.py --route <all|core|wsi|prepped|features>    (exit 1 nếu thiếu)
+#   core     : numpy, Pillow
+#   wsi      : 01 -> 02 -> 03 = core + PyYAML, psutil, tifffile, openslide-python + openslide-bin (DLL),
+#              imagecodecs (giải mã TIFF LZW/JPEG)
+#   prepped  : 03b = core + tifffile, imagecodecs
+#   features : 04/04b = core + h5py, psutil, PyYAML, torch, torchvision (torch cài từ CUDA index, xem dưới)
+#   Tùy chọn, không đổi exit code: pandas, scikit-learn, faiss-cpu, matplotlib, CONCH, transformers,
+#   open_clip_torch.
+
+# Core Python dependencies
+numpy
+pandas
+Pillow
+scikit-learn
+matplotlib
+h5py
+PyYAML
+requests
+
+# GPU stack (RTX 4060 Laptop 8 GB). Install torch from the CUDA index FIRST:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# torch/torchvision are intentionally commented out below: leaving them as
+# plain (uncommented) requirements means `pip install -r requirements.txt`
+# pulls the default PyPI wheel (CPU-only) from pypi.org, silently installing
+# or overwriting a CUDA build. Run the CUDA install line above FIRST, then
+# `pip install -r requirements.txt` for everything else.
+# torch
+# torchvision
+
+# CONCH (VLM mặc định) — weights gated, cần accept license + huggingface-cli login
+# pip install git+https://github.com/mahmoodlab/CONCH.git
+# Dự phòng khi CONCH không dùng được (backend "auto" tự chuyển):
+#   PLIP       -> transformers (đã có ở trên)
+#   BiomedCLIP -> open_clip_torch
+open_clip_torch
+
+# PLIP (vinid/plip) + local LLM backends (Qwen3 / DeepSeek-R1 via transformers)
+transformers>=4.40
+safetensors
+accelerate
+# optional: 4-bit weights so a 7-8B LLM fits in 8 GB VRAM
+# bitsandbytes
+
+# WSI IO / demo / reporting
+openslide-python
+# MỚI (PB-012/PB-013, 2026-11-27): thư viện native OpenSlide (DLL). openslide-python chỉ là binding;
+# thiếu gói này thì `import openslide` lỗi "Couldn't locate OpenSlide DLL" (đã gặp trên Python 3.14).
+# Chưa ghim version.
+openslide-bin
+# MỚI (P04-F9): stage 01 registry header probe (TIFF family) and probe RSS guard.
+tifffile
+# MỚI (đề xuất P06 review run_002, PB-012): codec cho tifffile khi stage 01/02/03 đọc TIFF nén
+# LZW/JPEG (đã tái hiện MissingNativeDependency khi thiếu gói). Chưa ghim version; chưa kiểm chứng wheel.
+imagecodecs
+psutil
+streamlit==1.65.0
+reportlab          # PDF export in 13_export_report.py
+# faiss KHÔNG còn bắt buộc: 06 --format npz + 07 dùng matmul GPU thay cho IndexFlatIP.
+# Cài nếu muốn giữ index cũ (không có wheel faiss-gpu chính thức cho Windows).
+faiss-cpu
+umap-learn         # 08b_compare_umap.py
+# Prediction models (10b, 10c)
+lifelines              # 10b_predict_survival.py - CoxPH survival model
+# scikit-survival      # Optional: Random Survival Forest; requires native ecos and
+					   # is not currently available as a wheel for Python 3.14.
+xgboost               # 10c_predict_stage_grade.py - XGBoost classifier (optional)
+lightgbm              # 10c_predict_stage_grade.py - LightGBM classifier (optional)

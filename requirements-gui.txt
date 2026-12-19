@@ -1,0 +1,3 @@
+# Desktop shell dependency; Streamlit and psutil are pinned/provided by requirements.txt.
+-r requirements.txt
+pywebview==6.2.1
