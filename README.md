@@ -1,7 +1,4 @@
-# H&E patch pipeline: 01–04b
-
-Bản tách mã nguồn nguyên byte của pipeline 01–04 và các nhánh 03b, 04b.
-Không có stage tên 04x trong nguồn; 04b là nhánh cuối được đóng gói.
+# H&E PatchLabs
 
 ## Nội dung
 
